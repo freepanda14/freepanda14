@@ -220,7 +220,7 @@ I can independently manage development projects from requirements gathering and 
 
 - **GitHub:** https://github.com/freepanda14
 - **Website:** https://freepanda.in
-- **LinkedIn:** [[Your LinkedIn URL]](https://www.linkedin.com/in/jeetendra-kumar-singh/)
+- **LinkedIn:** https://www.linkedin.com/in/jeetendra-kumar-singh
 - **Email:** jeetendra.14@gmail.com
 
 ---
